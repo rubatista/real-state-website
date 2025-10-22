@@ -1,9 +1,9 @@
 <template>
   <div>
-    <header />
+    <Header />
     <main>
       <slot />
     </main>
-    <footer />
+    <Footer />
   </div>
 </template>
